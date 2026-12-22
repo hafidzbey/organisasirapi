@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-label="OrganisasiRapi logo">
+  <rect width="720" height="200" rx="28" fill="#0F766E"/>
+  <g transform="translate(18 20)"><circle cx="56" cy="62" r="16" fill="#FFFFFF"/><circle cx="104" cy="62" r="16" fill="#F59E0B"/><path d="M28 122 c4-22 16-32 28-32 s24 10 28 32 Z" fill="#FFFFFF"/><path d="M76 122 c4-22 16-32 28-32 s24 10 28 32 Z" fill="#F59E0B" opacity="0.85"/></g>
+  <text x="196" y="96" font-family="Inter, 'Plus Jakarta Sans', Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">OrganisasiRapi</text>
+  <text x="198" y="136" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#F59E0B">Website dan portal pengurus, tanpa drama ganti periode.</text>
+</svg>
